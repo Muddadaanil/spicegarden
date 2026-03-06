@@ -1,0 +1,26 @@
+:root {
+  --sg-red: #b92e1f;
+  --sg-orange: #ff8a23;
+  --sg-cream: #fff7ef;
+  --sg-dark: #2c1b14;
+  --sg-muted: #6b5f59;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(150deg, #fff7ef 0%, #fff 45%, #ffe7d7 100%);
+  color: var(--sg-dark);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}

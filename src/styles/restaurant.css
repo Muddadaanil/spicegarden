@@ -1,0 +1,75 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-navbar {
+  background: linear-gradient(90deg, var(--sg-red), #db4b1f, var(--sg-orange));
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.hero-section {
+  background: linear-gradient(125deg, rgba(185, 46, 31, 0.92), rgba(255, 138, 35, 0.88)), url('https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+.home-food-image,
+.food-image {
+  height: 200px;
+  object-fit: cover;
+}
+
+.food-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(26, 14, 10, 0.12);
+}
+
+.menu-search {
+  max-width: 340px;
+}
+
+.offer-section {
+  background: linear-gradient(95deg, #8f2014, #d3411b, #ff8a23);
+}
+
+.offer-card {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  backdrop-filter: blur(2px);
+}
+
+.site-footer {
+  background: #2f1b16;
+}
+
+.dashboard-card {
+  border-left: 5px solid var(--sg-red);
+}
+
+@media (max-width: 767px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .home-food-image,
+  .food-image {
+    height: 180px;
+  }
+}
