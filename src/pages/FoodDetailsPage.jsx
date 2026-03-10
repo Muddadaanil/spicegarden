@@ -16,7 +16,7 @@ function FoodDetailsPage({ foods, onAddToCart }) {
         <div className="col-md-6">
           <p className="text-danger fw-semibold mb-2">{food.category}</p>
           <h2 className="fw-bold">{food.name}</h2>
-          <p className="text-secondary">{food.longDescription}</p>
+          <p className="text-secondary">{food.description}</p>
           <p className="h4 text-danger fw-bold mb-3">{formatINR(food.price)}</p>
           <p className="mb-4"><i className="bi bi-star-fill text-warning me-2" />{food.rating} Rating</p>
           <div className="d-flex gap-2">

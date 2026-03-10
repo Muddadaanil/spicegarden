@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
 
-function AdminLoginPage({ onAdminLogin, isAdminAuthenticated }) {
+function AdminLoginPage({ onAdminLogin, isAdminAuthenticated, defaultCredentials }) {
   const navigate = useNavigate()
   const [form, setForm] = useState({ email: '', password: '' })
   const [message, setMessage] = useState('')
@@ -32,6 +32,10 @@ function AdminLoginPage({ onAdminLogin, isAdminAuthenticated }) {
           <div className="bg-white rounded-4 shadow-sm p-4">
             <h2 className="fw-bold mb-4">Admin Login</h2>
             <p className="small text-secondary mb-3">Admin login</p>
+            <div className="alert alert-warning small py-2">
+              <div><strong>Default Email:</strong> {defaultCredentials.email}</div>
+              <div><strong>Default Password:</strong> {defaultCredentials.password}</div>
+            </div>
             <form onSubmit={handleSubmit}>
               <div className="mb-3">
                 <label className="form-label">Email</label>

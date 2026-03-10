@@ -250,6 +250,7 @@ function App() {
               <AdminLoginPage
                 onAdminLogin={handleAdminLogin}
                 isAdminAuthenticated={isAdminAuthenticated}
+                defaultCredentials={ADMIN_CREDENTIALS}
               />
             }
           />

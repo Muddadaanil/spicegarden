@@ -9,7 +9,6 @@ const emptyForm = {
   rating: '',
   image: '',
   description: '',
-  longDescription: '',
 }
 
 function ManageFoodPage({ foods, onAddFood, onEditFood, onDeleteFood }) {
@@ -49,7 +48,6 @@ function ManageFoodPage({ foods, onAddFood, onEditFood, onDeleteFood }) {
       rating: food.rating,
       image: food.image,
       description: food.description,
-      longDescription: food.longDescription,
     })
   }
 
@@ -67,8 +65,7 @@ function ManageFoodPage({ foods, onAddFood, onEditFood, onDeleteFood }) {
               <div className="col-md-3"><input className="form-control" type="number" step="0.01" placeholder="Price" name="price" value={form.price} onChange={handleChange} required /></div>
               <div className="col-md-3"><input className="form-control" type="number" step="0.1" placeholder="Rating" name="rating" value={form.rating} onChange={handleChange} required /></div>
               <div className="col-12"><input className="form-control" placeholder="Image URL" name="image" value={form.image} onChange={handleChange} /></div>
-              <div className="col-12"><textarea className="form-control" rows="2" placeholder="Short description" name="description" value={form.description} onChange={handleChange} required /></div>
-              <div className="col-12"><textarea className="form-control" rows="3" placeholder="Long description" name="longDescription" value={form.longDescription} onChange={handleChange} required /></div>
+              <div className="col-12"><textarea className="form-control" rows="3" placeholder="Description" name="description" value={form.description} onChange={handleChange} required /></div>
             </div>
             <div className="d-flex gap-2 mt-3">
               <button className="btn btn-danger" type="submit">{editingId ? 'Update Item' : 'Add Item'}</button>
